@@ -1,0 +1,1995 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="L1364" xml:lang="en">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>Creatures Of Impulse: TEI edition</title>
+    <author ref="lacyp:W0109"><persName>Gilbert, W.S.</persName><idno type="wikidata"
+     >Q348513</idno></author>
+    <respStmt>
+     <resp>TEI conversion</resp>
+     <name>Lou Burnard</name>
+    </respStmt>
+   </titleStmt>
+   <publicationStmt>
+    <distributor>Privately distributed by the Digital Lacy Project</distributor>
+    <idno type="LAE">L1364</idno>
+    <availability>
+     <licence target="https://creativecommons.org/publicdomain/zero/1.0/">The Lacy Project waives
+      all rights to the TEI encoding applied to this material, which it believes to be in the public
+      domain. You may copy, modify, distribute, or perform this work freely. </licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <bibl type="originalSource" n="91.14"><author n="W0109">Gilbert, W.S.</author>
+     <title type="main">Creatures of Impulse</title>
+     <title type="sub">A Musical Fairy Tale in one Act</title>
+     <extent>19 pp (UM copy: 460 - 479)<measure type="pp" quantity="17"/>
+      <measure type="spCount" quantity="400"/>
+      <measure type="spvCount" quantity="14"/>
+      <measure type="txWords" quantity="4955"/>
+      <measure type="spWords" quantity="4507"/>
+      <measure type="stWords" quantity="448"/>
+     </extent>
+     <title level="s"> Lacy's Acting Edition, volume 91, No. 1364</title><idno type="nic"
+      >N12676</idno></bibl>
+    <bibl type="surrogate"><ref
+      target="https://www.google.co.uk/books/edition/In_Three_Volumes/IWdsEKYqExsC">Google
+      Books</ref></bibl>
+    <bibl type="surrogate" subtype="copytext"><ref
+      target="https://babel.hathitrust.org/cgi/pt?id=mdp.39015067453566&amp;seq=460 ">UM from
+      HT</ref><ref target="local:Vol91/L1364/L1364-um.pdf"/></bibl>
+    <listEvent>
+     <event type="firstPerf" when="1871-04-02" source="text" where="Court">
+      <desc>Premiered at Royal Court Theatre 2 April 1871; Nicoll date 1871-04-15</desc>
+     </event>
+    </listEvent>
+   </sourceDesc>
+  </fileDesc>
+  <profileDesc>
+   <!--S 1 Music D. DRAMA-->
+   <textClass>
+    <catRef target="#sizeS"/>
+    <catRef target="#act1"/>
+    <catRef target="nic:D."/>
+    <keywords>
+     <term>DRAMA</term>
+    </keywords>
+   </textClass>
+   <particDesc>
+    <listPerson>
+     <person xml:id="L1364_M1">
+      <persName type="role">Sergeant Klooque</persName>
+      <persName type="spkr" n="48">Serg.</persName>
+     </person>
+     <person xml:id="L1364_M2">
+      <persName type="role">Boomblehardt</persName>
+      <persName type="spkr" n="47">Boom.</persName>
+      <persName type="spkr" n="1">Boomblehardt.</persName>
+     </person>
+     <person xml:id="L1364_M3">
+      <persName type="role">Peter</persName>
+      <persName type="spkr" n="78">Peter.</persName>
+     </person>
+     <person xml:id="L1364_M4">
+      <persName type="role">Jacques</persName>
+      <persName type="spkr" n="2">Jacques.</persName>
+     </person>
+     <person xml:id="L1364_F5">
+      <persName type="role">Martha</persName>
+      <persName type="spkr" n="41">Martha.</persName>
+     </person>
+     <person xml:id="L1364_F6">
+      <persName type="role">Pipette</persName>
+      <persName type="spkr" n="83">Pipette.</persName>
+     </person>
+     <person xml:id="L1364_F7">
+      <persName type="role">A Strange Old Lady</persName>
+      <persName type="spkr" n="75">O. Lady.</persName>
+     </person>
+     <person xml:id="L1364_mult">
+      <persName type="role">[Multiple speakers]</persName>
+      <persName type="spkr" n="8">All.</persName>
+      <persName type="spkr" n="1">Peter &amp; Pipette.</persName>
+      <persName type="spkr" n="3">Villagers.</persName>
+     </person>
+     <person xml:id="L1364_U">
+      <persName type="role">[Asstd Villagers]</persName>
+      <persName type="spkr" n="4">1st V.</persName>
+      <persName type="spkr" n="1">1st Villager.</persName>
+      <persName type="spkr" n="4">2nd V.</persName>
+      <persName type="spkr" n="3">3rd V.</persName>
+     </person>
+    </listPerson>
+   </particDesc>
+  </profileDesc>
+  <revisionDesc>
+   <change when="2026-12-16">Add wikidata link to titleStmt where possible</change>
+   <change when="2026-12-16">TEI autotagging by Gemini Pro 2.5</change>
+  </revisionDesc>
+ </teiHeader>
+ <text>
+  <front>
+   <titlePage>
+    <docTitle>
+     <titlePart type="main">Creatures Of Impulse</titlePart>
+     <titlePart type="sub">A Musical Fairy Tale, In One Act</titlePart>
+    </docTitle>
+    <byline>By <docAuthor>W. S. Gilbert</docAuthor> (Member of the Dramatic Authors' Society) Author
+     Of <title>Dulcamara, or the Little Duck and the Great Quack; </title><title>Allow me to Explain
+      ; </title><title>Highly Improbable; </title><title>Harlequin Cock Robin and Jenny Wren;
+      </title><title>La Vivandière, or True to the Corps; </title><title>The Merry Zingara, or The
+      Tipsy Gipsy and the Pipsy Wipsy; </title><title>No Cards (German Reed's);
+      </title><title>Robert the Devil, or the Nun, the Dun, and the Son of a Gun; </title><title>The
+      Pretty Druidess, or the Mother, the Maid, and the Mistletoe Bough; </title><title>An Old
+      Score; Ages Ago (German Reed's); </title><title>The Princess, a Whimsical Allegory;
+      </title><title>The Gentleman in Black; </title><title>Our Island Home (German Reed's);
+      </title><title>Palace of Truth; </title><title>A Sensation Novel in Three Volumes: (German
+      Reed's); </title><title>Randall's Thumb </title><title>Great Expectations; </title><title>On
+      Guard;</title> &amp;c., &amp;c. </byline>
+    <note>Music Composed By Alberto Randegger.</note>
+    <docImprint> Thomas Hailes Lacy, Theatrical Publisher, London </docImprint>
+   </titlePage>
+   <pb n="2"/>
+   <performance>
+    <head>Creatures of Impulse.</head>
+    <p>First performed at the <placeName>Royal Court Theatre</placeName> (under the management of
+     Miss M. Litton) on April 2nd, 1871.</p>
+
+    <castList>
+     <head>Characters</head>
+     <castItem>
+      <role gender="M">Sergeant Klooque</role>
+      <actor>Mr. Terrott</actor>
+     </castItem>
+     <castItem>
+      <role gender="M">Boomblehardt</role>
+      <roleDesc>(a Miser)</roleDesc>
+      <actor>Mr. Righton</actor>
+     </castItem>
+     <castItem>
+      <role gender="M">Peter</role>
+      <roleDesc>(a Young Farmer)</roleDesc>
+      <actor sex="F">Miss Maggie Brennan</actor>
+     </castItem>
+     <castItem>
+      <role gender="M">Jacques</role>
+      <roleDesc>(a Villager)</roleDesc>
+      <actor>Mr. Parry</actor>
+     </castItem>
+     <castItem>
+      <role gender="F">Martha</role>
+      <roleDesc>(Landlady of the Three Pigeons)</roleDesc>
+      <actor>Miss Bufton</actor>
+     </castItem>
+     <castItem>
+      <role gender="F">Pipette</role>
+      <roleDesc>(her Niece)</roleDesc>
+      <actor>Miss Bishop</actor>
+     </castItem>
+     <castItem>
+      <role gender="F">A Strange Old Lady</role>
+      <actor>Miss Lucy Franklein</actor>
+     </castItem>
+     <castItem>
+      <roleDesc>Villagers, &amp;c.</roleDesc>
+     </castItem>
+    </castList>
+   </performance>
+   <div type="costume">
+    <p><label>Costumes.</label>—Alsatian.</p>
+   </div>
+  </front>
+  <body>
+
+   <div type="act">
+    <head>Act I</head>
+    <div type="scene">
+     <head>Creatures Of Impulse.</head>
+     <stage>Scene.- Exterior of "The Three Pigeons," a Country Inn; entrance to inn, R.; entrance
+      through gate, c.</stage>
+     <stage>Jacques and Villagers discovered.</stage>
+     <spGrp>
+      <head>Opening Chorus.</head>
+      <sp who="#">
+       <l>Did you ever know a lady</l>
+       <l>So particularly shady,</l>
+       <l>Though a very nice old party she was thought to be?</l>
+       <l>I could see, upon my honour,</l>
+       <l>When I first set eyes upon her,</l>
+       <l>That she wasn't any better than she ought to be.</l>
+      </sp>
+     </spGrp>
+     <stage>Enter Boomblehardt, L., with a very large bag of gold-they shake hands with him.</stage>
+     <sp who="#L1364_M2">
+      <speaker>Boomblehardt.</speaker>
+      <p>I give you good morning, ladies. I give you good morning, Peter.</p>
+     </sp>
+     <sp who="#L1364_M4">
+      <speaker>Jacques.</speaker>
+      <p>What, for nothing?</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Yes, I don't charge for it.</p>
+     </sp>
+     <sp who="#L1364_U">
+      <speaker>1st Villager.</speaker>
+      <p>Why, Master Boomblehardt, you're getting liberal in your old age.</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Yes, my dear, yes – he's but a churl that keeps all his happiness to himself. It's a lovely
+       day! the very trees are waving their long arms in ecstacy at the bright blue sky above them,
+       and the bright green fields below them; and the pretty little birds are carolling a hymn of
+       gratitude from their very topmost branches. It is indeed a good morning, and I give it you –
+       I give it you!</p>
+     </sp>
+     <sp who="#L1364_M4">
+      <speaker>Jacques.</speaker>
+      <p>You've got some more happiness in that long bag of yours, if one may judge by the chink of
+       it. Can't you spare some of that?</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Ha, ha! Do you know what that is? It's go-o-o-old!</p>
+     </sp>
+     <pb n="4"/>
+     <sp who="#L1364_U">
+      <speaker>2nd V.</speaker>
+      <p>All gold ?</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Yes, my dear, all go-o-o-old! It's my poor little rents that I've been collecting.</p>
+     </sp>
+     <sp who="#L1364_U">
+      <speaker>1st V.</speaker>
+      <p>And are you going to keep it all to yourself?</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>No, no, I'm not so bad as that! I'm going to give you a little treat with it a little
+       treat.</p>
+     </sp>
+     <sp who="#L1364_mult">
+      <speaker>All.</speaker>
+      <p>A treat!</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Yes, my dears, a treat! Have you any money of your own?</p>
+     </sp>
+     <sp who="#L1364_U">
+      <speaker>2nd V.</speaker>
+      <p>Not a penny.</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Not a penny? Very good. The greatest pleasure in this world is the possession of money. Now
+       that is a pleasure you can't have, because you don't possess any. The next greatest pleasure
+       is looking at other people's money, and it's in my power to give you that pleasure, and shall
+       I grudge it to you? No! See! <stage>(handling gold)</stage> Isn't it pretty! It's all
+       go-o-o-old! Real golden guineas!</p>
+     </sp>
+     <sp who="#L1364_mult">
+      <speaker>All.</speaker>
+      <p>Oh, shabby, shabby!</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>There's gratitude for you! Well, it's the way of the world; but, do what I will, I cannot
+       please people. Where's Mistress Martha?</p>
+     </sp>
+     <stage>Enter Peter, R.</stage>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>She's inside, trying to induce her strange old lady to go.</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>What strange old lady?</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Why a wicked old woman who has been staying at the "Three Pigeons" for the last six weeks.
+       She won't pay any rent, and she won't go; but here comes Martha – she'll tell you all about
+       it.</p>
+     </sp>
+     <stage>Enter Martha from inn, very angry.</stage>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Well, it's no use, she won't budge.</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>How de do, Mistress Martha, I give you good morning. I've been collecting my rents, and I
+       want a room at the Three Pigeons to-night.</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Do you? Then you can't have one. <stage>(sitting, L.)</stage></p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Can't have one?</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>No. Unless my strange old lady turns out. And she won't!</p>
+     </sp>
+     <sp who="#L1364_U">
+      <speaker>1st V.</speaker>
+      <p>But why don't you seize her baggage?</p>
+     </sp>
+     <pb n="5"/>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>She hasn't got any,</p>
+     </sp>
+     <sp who="#L1364_U">
+      <speaker>2nd V.</speaker>
+      <p>Stop her food, then!</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>I have, and she don't mind that, She's eaten nothing at all for three weeks.</p>
+     </sp>
+     <sp who="#L1364_U">
+      <speaker>3rd V.</speaker>
+      <p>Nothing at all for three weeks?</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Nothing whatever!</p>
+     </sp>
+     <sp who="#L1364_U">
+      <speaker>3rd V.</speaker>
+      <p>Why, she'll be starved!</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>No; she says she never felt better in her life. She says that food always disagrees with
+       her!</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p><stage>(L.)</stage> It disagrees with me sometimes, but I take it for all that!</p>
+     </sp>
+     <sp who="#L1364_U">
+      <speaker>1st V.</speaker>
+      <p>Why don't you turn her out neck and crop?</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Turn out a woman who can live on nothing for three weeks? Why, she's a fairy! She'd be in
+       again through the key-hole in a twinkling!</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>I know how to prevent that.</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>How?</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Stuff up the key hole.</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Peter, you're a goose.</p>
+     </sp>
+     <stage>Enter Pipette, running from L. U. E.</stage>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Oh, aunt, aunt! I've such news for you! <stage>(sees Villagers)</stage> Oh, I didn't know
+       anybody was here. Oh, I beg your pardon! Oh, gracious! Oh, how extremely awkward!</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Why, what's the matter with the girl?</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Oh, I'm so confused!</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Why what has confused you?</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Oh, it's all these people! Oh, please go away! Oh, I can't bear people!</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Why bless the girl, how shy she is!</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Shy! there isn't a greater donkey in the country. Why there's a portrait of her great
+       grandfather in her bed room, and she always turns its face to the wall before she does her
+       hair.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Well, I've been properly brought up. A young girl can't be too particular.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>But what has happened?</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Oh, I can't tell you before all these people! Oh, please send them away!</p>
+     </sp>
+     <sp who="#L1364_U">
+      <speaker>1st V.</speaker>
+      <p>Oh, I'm sure, if we're in the way – </p>
+     </sp>
+     <stage>Exit into inn</stage>
+     <pb n="6"/>
+     <sp who="#L1364_U">
+      <speaker>2nd V.</speaker>
+      <p>If it's very improper, we wouldn't hear it for the world. But I dare say Mr. Boomblehardt
+       and Peter won't mind.</p>
+     </sp>
+     <stage>Exit into inn.</stage>
+     <sp who="#L1364_U">
+      <speaker>3rd V.</speaker>
+      <p>Put it to them as delicately as you can, Jenny. A young girl can't be too particular.</p>
+     </sp>
+     <stage>Exit into inn.</stage>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Well, now that they're gone, what's is it? If it's imperence, whisper!</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Oh, if you please it's a sergeant, and he's coming here!</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>A sergeant! Well, and what is there to blush at in that?</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Oh, but he's such a long sergeant! You can't think what a long sergeant he is! And oh, if
+       you please, he's got a moustache and all sorts of dreadful things.</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>A sergeant? It must be the famous Sergeant Klooque, who distinguished himself at
+       Johannisberg – he's the bravest soldier in His Majesty's service. This is his native village,
+       and he wrote to me to say that he would be here in the course of the week – on furlough. He's
+       going to make the Three Pigeons his head quarters.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>A live sergeant coming to stop with us?</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Certainly.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Oh, then, if you please, and if it's quite convenient, I should like to retire from the
+       world and go into a monastery.</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>A monastery? So should I.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Oh, if you please, I mean a nunnery.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>A nunnery? So should I.</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Nonsense; stop here and welcome the brave gentleman, and if you don't do it well you shall
+       marry Peter to-morrow. Now, Master Boomblehardt, if you'll step into the house we'll see what
+       we can do for you.</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>By all means. Allow me to present you with – </p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>With what, for gracious sake?</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>My arm.</p>
+     </sp>
+     <stage>Exeunt Boomblehardt and Martha into the house.</stage>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p><stage>(crying)</stage> Oh dear, oh dear, what shall I do; I don't know how to welcome a
+       brave gentleman.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p><stage>(R.)</stage> Don't welcome him.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>But if I don't I shall have to marry you to-morrow.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Never mind – it'll serve me right.</p>
+     </sp>
+     <pb n="7"/>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>But I hate brave gentlemen.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>But I am not a brave gentleman.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>You? You're the greatest coward between this and Trent.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>I am a coward.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>I hate a brave gentleman, but I detest a coward.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>All men are cowards.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>What? Jacques Bonpré, who gave you that thrashing at Bontemps fair, and Pierre Pontois, who
+       tied you on your horse wrong side before for trotting over his turnips? And Jean Leroux, who
+       dragged you you through a horse pond for plundering his egg-roosts?</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>All cowards? I've a theory about that. In danger, all men are equally frightened, but some
+       men have the power of concealing their fears – others haven't. I'm one of those who haven't.
+       Some men are afraid to own that they are frightened – other men are not. I'm one of those who
+       are not.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Well, at all events Sergeant Klooque is a brave man, and I advise you to be civil to him.
+       Oh dear, oh dear, what shall I do? – How I do hate a man!</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>So do I.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Oh, how I wish the world was full of women!</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>So do I.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Now I'm not at all afraid of women.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>No more am I.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>I like women.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>So do I!</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>But men are so – so – so – </p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Oh, they are – </p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>What?</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>So – So. Very so – so.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>I mean they are so fond of staring at one, and putting their arms round one's waist, and
+       squeezing one's hand.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Yes, it's their way; I've done it myself.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>They wink too.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Yes, they would.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Now women never wink at me. They let me alone.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>They let me alone, too, worse luck.</p>
+     </sp>
+     <pb n="8"/>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>You can say what you like to a woman – at least I mean I can. But I can't even look at a
+       man.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>You can look at me.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>I don't call you a man.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Well, don't call <hi>him</hi> a man, and then you can say what you like to him. He won't
+       mind it.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>That's impudent.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>It's meant to be.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>If you want to be impudent, why don't you be impudent to a man?</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Oh, I should be a fool! Why he'd box my ears!</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>And you pretend to love me!</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Exactly – I pretend to love you. That's all. It amuses you and gratifies me.
+        <stage>(aside)</stage> I'll show her that she's not going to ride rough shod over me!
+        <stage>(aloud)</stage> You've got my snug little farm in your eye.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Peter!</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Well?</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Peter, you're a pig!</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>A pig?</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>A pig!</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Then you've got my snug little sty in your eye!</p>
+     </sp>
+     <stage>Enter Sergeant Klooque, L. U. E.</stage>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Young lady, I salute you! The hero of Johannisberg salutes you!</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Oh, my goodness, he's going to salute me! Peter, if he salutes me, I'll scream!</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>The young lady appears alarmed?</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>The young lady is very shy.</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Shy?</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Yes. You soldiers are such disreputable dogs.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Oh, yes, if you please, sir, you soldiers are such disreputable dogs! Oh, if you please, I
+       didn't mean that! Oh, my! what a dreadful thing to have said!</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Some soldiers are – – but not the Hussars of the King's Body Guard. Our colonel is
+       extremely particular.</p>
+     </sp>
+     <spGrp>
+      <sp who="#L1364_M1">
+       <speaker>Serg.</speaker>
+       <l>A soldier of the King's hussars,</l>
+       <l>Although a gallant son of Mars;</l>
+       <l>To no one may he be gallant,</l>
+       <l>Except his mother and his aunt!</l>
+      </sp>
+      <sp who="#L1364_mult">
+       <speaker>All.</speaker>
+       <l>Except his mother and his aunt!</l>
+      </sp>
+      <pb n="9"/>
+      <sp who="#L1364_F6">
+       <speaker>Pipette.</speaker>
+       <l>A very proper rule indeed,</l>
+       <l>And one that surely should succeed.</l>
+      </sp>
+      <sp who="#L1364_M3">
+       <speaker>Peter.</speaker>
+       <l>But don't you find it rather slow – </l>
+       <l>Monotonous, in fact?</l>
+      </sp>
+      <sp who="#L1364_M1">
+       <speaker>Serg.</speaker>
+       <l>Oh no!</l>
+       <l>Each warrior who joins our corps,</l>
+       <l>Can count his mothers by the score;</l>
+       <l>And as for aunts as I'm alive – </l>
+       <l>Each grenadier has thirty-five!</l>
+      </sp>
+      <sp who="#L1364_mult">
+       <speaker>All.</speaker>
+       <l>Each grenadier has thirty-five.</l>
+      </sp>
+      <sp who="#L1364_M3">
+       <speaker>Peter.</speaker>
+       <l>I shouldn't like to serve with him;</l>
+       <l>One's aunt's are elderly and grim.</l>
+      </sp>
+      <sp who="#L1364_F6">
+       <speaker>Pipette.</speaker>
+       <l>One's mothers too, as facts will show,</l>
+       <l>Are always aged dames.</l>
+      </sp>
+      <sp who="#L1364_M1">
+       <speaker>Serg.</speaker>
+       <l>Oh, no!</l>
+       <l>The grimmest aunt in all our corps,</l>
+       <l>Is seventeen – or little more;</l>
+       <l>The oldest mother's age may be,</l>
+       <l>A little short of twenty-three!</l>
+      </sp>
+      <stage>Ensemble.</stage>
+      <sp who="#L1364_mult">
+       <speaker>Peter &amp; Pipette.</speaker>
+       <l>Oh, Sergeant, I begin to take!</l>
+       <l>I'm much afraid that you're a rake!</l>
+      </sp>
+      <sp who="#L1364_M1">
+       <speaker>Serg.</speaker>
+       <l>My meaning they begin to take,</l>
+       <l>It's pretty clear that I'm a rake!</l>
+      </sp>
+     </spGrp>
+     <stage>Enter Martha, from inn.</stage>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Sergeant Klooque as I'm alive.</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Mistress Martha! Why, how pretty you're grown!</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>This is indeed a distinction you have conferred on us!</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Oh!</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Well, what's the matter with the girl?</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Oh, if you please, I was thinking that the sergeant has had so many distinctions conferred
+       on him, that he can afford to spare us one. Oh, if you please, I didn't mean that! Oh, dear,
+       what have I said!</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>And what a big man you've grown! Why you were a little drummer boy when you left us, and
+       now you're a gigantic sergeant!</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Yes, I've risen in the service.</p>
+     </sp>
+     <pb n="10"/>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>And some day, I suppose, you'll be an officer ?</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Yes – but that will be a long time first.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Oh!</p>
+     </sp>
+     <sp who="#L1364_mult">
+      <speaker>All.</speaker>
+      <p>Well?</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Oh, if you please, I was thinking, if you're six foot long as a sergeant, how long will you
+       be before you're a captain? Oh, if you please, I didn't mean that! Oh, my! I wish I hadn't
+       spoken.</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Pipette, you're a goose <stage>(to Sergeant)</stage> But we're very glad to see you, and I
+       hope you'll make the Three Pigeons your home as long as your furlough lasts.</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>With pleasure, Martha. I've been roughing for the last six months, and it's no little treat
+       to look forward to six weeks' holiday in a pretty inn, in a pretty village, with a pretty
+       landlady to look after one's wants. <stage>(puts his arm round her waist)</stage></p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Oh, if you please, aunt, perhaps your son would like to see his room.</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>My son?</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Your nephew, then?</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>My nephew?</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Oh, if you please I thought he must be one or the other, as his Colonel is very strict, and
+       only allows his soldiers to kiss their mothers or their aunts. Oh dear, I wish I hadn't said
+       that! Oh my! what a dreadful thing to have said!</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>When a soldier is on furlough, discipline is relaxed. <stage>(kisses Martha)</stage> But
+       why are you sighing?</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>I'm thinking of my old lady. She won't pay my rent, and she's eaten nothing and drunk
+       nothing for a fortnight, and she looks as plump as ever! <stage>(mysteriously)</stage> She's
+       a fairy!</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Bah!</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Eh?</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Stuff! I don't believe.</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>And why?</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Fairies do everything with a wand, don't they?</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Well?</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Well, she cleans her teeth with a toothbrush, I've seen her.</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Peter, you're a goose!</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>I say, Peter.</p>
+     </sp>
+     <pb n="11"/>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Well?</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>It'll be a bad look out for you and me about Michaelmas!</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Suppose we tackle the old lady by turns.</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Ah, but who'll begin?</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p><stage>(boldly)</stage> I will.</p>
+     </sp>
+     <sp who="#L1364_mult">
+      <speaker>All.</speaker>
+      <p>You.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>I. She's no more a fairy than I am – she's an ugly old woman, and I'd rather tackle one
+       ugly old woman than a dozen handsome men. Afraid of an old woman! Why the older they are the
+       less I fear 'em!</p>
+     </sp>
+     <stage>Exeunt Pipette, Martha, and Sergeant, to house, R.</stage>
+     <stage>Enter Old Lady, C.</stage>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Now for it. I say, old lady!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Well, young man?</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>I've a bone to pick with you.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Can't stop, my time's valuable.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Oh, but you must?</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Must, eh?</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Do you see that? <stage>(showing his arm)</stage> Feel it.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Mercy, what a ridiculous little arm!</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p><stage>(pointing to biceps)</stage> Do you know what that is?</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Well, I can guess!</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>What is it?</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>I suppose it's the bone you're going to pick with me. We may spare ourselves the trouble –
+       there's very little on it.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p><stage>(in a rage)</stage> I say, I'm not accustomed to stand that sort of thing from a
+       woman of your age you know.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Do you know my age?</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>About eighty, I should say. <stage>(aside)</stage> That'll put her back up!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Eighty! Nonsense, I'm eight hundred and forty-two.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Well, you don't look it.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Peter, you're a dangerous little man!</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>I am a dangerous little man as you'll discover. Now, look here, ma'am.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>I'm all attention, Peter!</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>You've been here six weeks.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>True.</p>
+     </sp>
+     <pb n="12"/>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>You've paid no rent.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>None.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>You don't mean to pay any.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Not a penny.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>You don't eat anything.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Nothing.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>You don't drink anything.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Not a drop.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>And if you did you wouldn't pay for it.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Not a penny.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Now hasn't it occurred to you that on the whole you're not a profitable customer?</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Yes, that reflection has occurred to me. But look at it from my point of view. If you could
+       get all you wanted from a first-rate inn without paying for it, how long would you stop
+       there?</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>I should stop there until somebody did to me what I'm going to do to you.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>What's that?</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Turn you out. Come – toddle – trundle – vanish! <stage>(he squares up to her as if about to
+        strike her)</stage></p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Why, Peter, would you strike an old woman?</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Why not? you're as big as I am. Besides you've less to lose. You are very ugly, and no
+       amount of thrashing would make you uglier than you are. Now I am very beautiful, and a tap on
+       the nose would play the very deuce with me! Come – toddle! <stage>(squares up at
+       her)</stage></p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Very well, Peter, you're a coward to square up at an old woman, and as a punishment you
+       will be so good as to go on squaring up to every one you meet and telling them to "come on!"
+       until further notice.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>What, squaring up like this? <stage>(squaring)</stage> Come on!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Yes, just like that.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>What, at everybody I come across? <stage>(squaring)</stage> Come on!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Yes, at everybody you come across.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Big and little! <stage>(squaring)</stage> Come on!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Yes, big and little.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p><stage>(howling)</stage> But they won't like it! <stage>(squaring)</stage> Come on!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Not a bit.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>They'll hit me back! Come on!</p>
+     </sp>
+     <pb n="13"/>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>I hope so.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p><stage>(squaring very fiercely and hitting out right and left, and howling all the
+        time)</stage> Oh, please don't make me go on squaring at everyone like this. Come on!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Must be done, Peter!</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>But here's the sergeant coming. Must I square up to him? He's six feet high. Come on!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>That's unlucky; but it must be done.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>I think I'll go. Come on!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>I think you'd better. <stage>(Peter goes off, L., squaring, hitting out violently, and
+        crying out, "Come on!")</stage></p>
+     </sp>
+     <stage>Enter Sergeant, R., from inn, and stares at him in astonishment.</stage>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Is the young man unwell?</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>No, he's quite well. He's practising his boxing.</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>What for?</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>He says you flirt with Pipette, and he's going to give you a thrashing.</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Ho, ho, ho! Now, my dear little old lady, I'm going to beg a favour of you.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Go away, soldier chap, I hate soldier chaps! Do you know what effect a red coat has on me?
+       It drives me mad.</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>You're not the only lady it affects in that way. I've brought you a message from Mistress
+       Martha. She wants you to go.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Go?</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Go! Come, old lady, <stage>(puts his arm round her waist)</stage> be reasonable.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Go away, soldier! I hate soldiers. Go away! <stage>(strikes at him with her
+       crutch)</stage></p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>I say – gently, old lady! <stage>(ducking to avoid crutch)</stage></p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Go away, I say! You're a dissipated fellow to dare to put your arms round an unprotected
+       woman's waist! You wouldn't do it if my papa were here! <stage>(thrashes him with
+        crutch)</stage></p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Confound it, ma'am; your stick hurts! <stage>(ducking)</stage> Don't, ma'am, dont!
+        <stage>(ducks)</stage> dont, I say! <stage>(ducks)</stage></p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>And as a punishment for your impertinence,
+       <pb n="14"/> you will be so good as to go on ducking and dodging, and saying "Don't" to every
+       one you meet, until further notice.</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>What, like this? <stage>(ducking)</stage> Don't!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Yes, like that.</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>But they'll think I'm afraid of 'em! <stage>(ducking)</stage> Don't!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Sure to!</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>But I'm not afraid of any one! Don't!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>No, you are the bravest man in the army!</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>I shall lose my reputation! I shall be branded as a coward! Don't!</p>
+     </sp>
+     <stage>Enter Pipette from inn, R., she stares at Sergeant in astonishment.</stage>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Oh, if you please, Mistress Martha's compliments, and have you been successful?</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>No, she won't go! <stage>(ducking)</stage> Don't!</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>I wasn't going to. Oh! if you please, what's the matter?</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Oh, it's nothing! it'll pass off. <stage>(ducking)</stage> _Don't!</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Wouldn't you like to lie down? I'm not going to hurt you.</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>No, no my dear, I'm quite well. <stage>(ducking)</stage> Don't! don't!</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>It's your fun I suppose ?</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Exactly. It's my fun! <stage>(ducking)</stage></p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>He's showing you how he fought the enemy at Johannisberg.</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>No, my dear! I'm showing you how the enemy fought us. This is the way they retreated.
+       Don't! don't! don't!</p>
+     </sp>
+     <stage>Exit Serjeant, L., ducking and backing.</stage>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>What a strange young man?</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>He's a very rude young man.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Rude?</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Yes. He put his arm round my waist.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Are you his mother?</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>No, my dear, I'm not.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Nor his aunt?</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>No.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Then I'll tell his colonel, and he'll be flogged!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>I should like to see him flogged.</p>
+     </sp>
+     <pb n="15"/>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>So should I! Oh my, what am I saying? Oh, dear, I didn't mean that!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Well, my dear, and what do you want?</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>I want to ask you a great – great favour.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Yes?</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>You're such a dear old lady, that I'm sure you'll grant it.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Yes, I'm a pleasant old person.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Although you've past your prime, you've such bright eyes, and such red cheeks, and such a
+       happy expression of countenance, that you're prettier than many a young girl I know.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Yes, I'm attractive – attractive, nothing more.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Well, you're such a dear old lady, and I'm so fond of you, and you've made yourself so
+       pleasant and so agreeable, that what I want you to do is to – is to – </p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Yes, is to – is to?</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Is to go.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Go?</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Go. You see they don't appreciate you as much as I do. I think you're a dear old lady –
+       perhaps the dearest old lady I ever saw, but they don't.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Oh, they don't?</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>No, I can't understand it, but it is so. Now I'm sure you're too proud – too noble – too
+       high spirited to remain where you're not wanted. Aren't you, you dear – dear old lady?
+        <stage>(kisses her)</stage> Oh, I declare I could kiss those cherry cheeks all day long!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>All day long?</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>All day long! <stage>(kisses her)</stage></p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Very good – you're telling stories, my dear, and must be punished. As a punishment you will
+       be so good as to go about offering to kiss, and fondling every one you meet, until further
+       notice.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>What, like that? <stage>(makes kissing noise)</stage> Kiss me!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Yes, like that!</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>But people will think so odd. Kiss me!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Yes, they'll be surprised at first.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>But I say – gentlemen and all? Kiss me!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Yes, gentlemen and all.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>But they won't like it!</p>
+     </sp>
+     <pb n="16"/>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Oh no, they won't mind it.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>But I'm so shy! I can't look at a gentleman without blushing. Kiss me!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Oh, you'll get over your shyness after a year or two of that sort of thing.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Kiss me! Oh dear, oh dear, I don't know what people will say! Kiss me!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>I do. They'll say you quiet ones are always the worst. And so you are.</p>
+     </sp>
+     <stage>Enter Boomblehardt from inn, R.</stage>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Oh, dear, here's that disgusting old wretch, Boomblehardt. I hate the sight of him!
+        <stage>(to Boomblehardt)</stage> Kiss me.</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Certainly, my dear. <stage>(kisses her)</stage></p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>How dare you take such a liberty! You insolent old man! Kiss me.</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Again! Why, of course. <stage>(kisses her)</stage></p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Oh, you disgusting old man! <stage>(boxes his ears)</stage> I'll tell my aunt, and she'll
+       turn you out of doors, and you shall be hooted through the village. Kiss me.</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p><stage>(puzzled)</stage> Thank you – no more this morning.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Thank you, I'm sure! Oh, dear, oh, dear! What shall I do?</p>
+     </sp>
+     <stage>Exit crying into house, R.</stage>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>What a very strange girl.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p><stage>(seated)</stage> I am a very strange girl.</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Ah – I was not referring to you. But I want a word with you. I want to make a bargain with
+       you.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Well, get on.</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Well, Mistress Martha has sent me to induce you to go; but I don't want to do anything of
+       the kind. I want you to stay. So if you'll fall in with my views I'll do all I can to prevent
+       their turning you out.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Well, what are your views?</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>You have the wonderful gift of living without food.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Yes – I have that gift.</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>For the last fifty years I've been trying to master that wonderful secret, but in vain.
+       It's true I've brought myself down to one hard boiled egg and a tea-cup full of soup per
+       diem, but I find even that a great drain on my resources. Now, if you'll teach me how to live
+       <pb n="17"/> comfortably – I don't say luxuriously, but comfortably – on nothing at all, I'll
+       give you – yes, I'll give you a guinea!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>You'll give me a guinea?</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Yes – half down and half by a bill at six months. Well, come – say a guinea down. There,
+       look at it! A whole guinea! Weighit! Taste it! Look at the milling. Oh it's a beautiful
+       guinea! <stage>(she takes it and tests it)</stage></p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>You're a very mean old man, and you must be punished for it. You'll have the goodness to go
+       on offering guineas from your long bag to every one you meet until further notice.</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>What, like this – Allow me to offer you a guinea.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Thank you. <stage>(takes it)</stage> Yes, like that.</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>To every one I meet?</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Yes, to everyone you meet.</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Allow me to offer you a guinea.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>With pleasure, Mr. Boomblehardt. <stage>(takes it)</stage></p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p><stage>(in dismay)</stage> But people who don't know me will think I'm making them a
+       present!</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>No doubt of it.</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>But I never made a present in my life !</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Then it's high time you began. <stage>(going)</stage></p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Are you going?</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Yes, I have some charms to work.</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>I don't see them. Allow me to offer you a guinea.</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Thank you – don't go that way or you'll meet Peter. Now to have a word or two with Mistress
+       Martha.</p>
+     </sp>
+     <stage>Exit into inn, R.</stage>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Here's a pretty state of things! Ruin stares me in the face!</p>
+     </sp>
+     <stage>Enter Sergeant, L.</stage>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>I must see the old lady – I can't stand this any longer. <stage>(sees Boomblehardt and
+        begins to duck and back)</stage> Don't! Don't!</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Allow me, sir, to offer you a guinea.</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>You're very good, but – Don't, don't!</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>I can't help it – I must! An irresistible impulse compels me to keep on going like this.
+       Allow me to offer you a guinea.</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p><stage>(taking it)</stage> Please understand that when I say
+       <pb n="18"/> don't, I don't mean don't; I say don't because an irresistible impulse compels
+       me to say don't! don't! don't!</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Don't be frightened, young man, I am not going to hurt you.</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Don't! don't!</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Not for worlds.</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>I tell you I say "don't," in compliance with an irresistible impulse. It's a spell.</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Dear me, this is extremely curious. <stage>(sitting and examining Sergeant critically
+        through eye-glass, as he bobs and ducks all over the stage)</stage> A purely reflex action
+       of the muscles of the neck and shoulders. Allow me to offer you a guinea.</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Don't, don't! I wish you'd go.</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>My dear sir, I may as well hand my guineas to you as to anybody else; and you amuse me very
+       much, you make me laugh. Ha! ha!</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Hang the fellow, how shall I get rid of him? Stop, here's Pipette – I have it! I'll back
+       from Pipette on to him!</p>
+     </sp>
+     <stage>Enter Pipette from house, Sergeant turns to her and backs from her on to Boomblehardt's
+      toes.</stage>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Here, I say, sir, look where you're coming to !</p>
+     </sp>
+     <stage>Sergeant backs him off the stage, L. U. E.</stage>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Thank heaven he's gone at last!</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p><stage>(to Sergeant)</stage> Kiss me!</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Eh? <stage>(ducking)</stage> Don't!</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>I can't help it. Kiss me!</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Don't! don't!</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Don't be angry, sergeant, but it's an irresistible impulse. Kiss me!</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>I'm not angry – I like it. Don't, don't!</p>
+     </sp>
+     <stage>Enter Peter, L., squaring.</stage>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Hallo, Jenny, kissing Sergeant Klooque! Come on!</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Please, Peter, I can't help it. It's an irresistible impulse. Kiss me! <stage>(to
+        Peter)</stage></p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Come on! Come on! <stage>(squaring – he squares at Sergeant who ducks)</stage></p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Oh dear, oh dear, they're going to fight about me. My character will be gone in no
+       time.</p>
+     </sp>
+     <pb n="19"/>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Come on! Come on!</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Don't, don't!</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Please don't be angry, sergeant, but I'm compelled to hit you. I am acting under an
+       irresistible impulse.</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>And don't you suppose I'm ducking and dodging because I'm afraid of you. I, too, am acting
+       under an irresistible impulse.</p>
+     </sp>
+     <stage>Enter Boomblehardt, L. U. E.</stage>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p><stage>(to Sergeant)</stage> Allow me to offer you a guinea.</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Sir, I have great pleasure in taking it. <stage>(Peter hits Boomblehardt on the
+        back)</stage></p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p><stage>(to Peter)</stage> Allow me to offer you a guinea.</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>A guinea? Thank you! Come on!</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p><stage>(to Pipette)</stage> Pipette, allow me to offer you a guinea.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>You're a disreputable old scamp! Kiss me, kiss me!</p>
+     </sp>
+     <stage>Enter Martha and Villagers from inn.</stage>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p><stage>(to Villagers, pushing them all away)</stage> Go away! go away! Get out of this –
+       get out of this!</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p><stage>(ducking)</stage> Why, Martha, what's the matter?</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Don't be frightened, Sergeant – I don't mean it. I tried with my three servants just now to
+       make the old lady go, and she compels us to turn everybody out of my inn until further
+       notice! Why I shall be ruined ! Go away – get out of this! <stage>(to one and all in
+        succession)</stage></p>
+     </sp>
+     <sp who="#L1364_mult">
+      <speaker>Villagers.</speaker>
+      <p>Go away – go away – get out of this – get out of this.</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Allow me, ma'am, to offer you a guinea.</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Certainly; thank you – go away.</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Another.</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Thank you – go away. <stage>(to the others)</stage> Go away – get out of this – go
+       away.</p>
+     </sp>
+     <sp who="#L1364_mult">
+      <speaker>Villagers.</speaker>
+      <p>Go away – get out of this – go away!</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p><stage>(to Sergeant)</stage> Kiss me, kiss me !</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p><stage>(to Sergeant)</stage> Come on, come on!</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>Don't, don't, don't!</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Go away! go away – get out of this – go away!</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Allow me to offer you a guinea. <stage>(to all in succession)</stage></p>
+     </sp>
+     <stage>Enter Old Lady from inn. they all rush to her.</stage>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p><stage>(pushing her)</stage> Go away – go away!</p>
+     </sp>
+     <sp who="#L1364_mult">
+      <speaker>Villagers.</speaker>
+      <p>Get out of this – go away!</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>Come on, come on!</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p><stage>(apart from the others)</stage> Don't, don't!</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Kiss me! kiss me! <stage>(trying to kiss Old Lady)</stage></p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Allow me to offer you a guinea. <stage>(they hustle her about the stage)</stage></p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p>Stop! stop! stop! <stage>(they all desist)</stage> I release you all. <stage>(all
+        relapse)</stage> I can manage you separately, but altogether you're too many for me! The
+       spell is removed !</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Then you'll go?</p>
+     </sp>
+     <sp who="#L1364_F7">
+      <speaker>O. Lady.</speaker>
+      <p><stage>(sulkily)</stage> Yes I'll go.</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p><stage>(to Sergeant)</stage> Then you're not a coward ?</p>
+     </sp>
+     <sp who="#L1364_M1">
+      <speaker>Serg.</speaker>
+      <p>A coward? No! And you don't want to kiss everybody?</p>
+     </sp>
+     <sp who="#L1364_F6">
+      <speaker>Pipette.</speaker>
+      <p>Kiss everybody? No! <stage>(to Peter)</stage> And you're not a brave man?</p>
+     </sp>
+     <sp who="#L1364_M3">
+      <speaker>Peter.</speaker>
+      <p>A brave man? No! <stage>(to Martha)</stage> And you don't want to turn everybody out of
+       your inn?</p>
+     </sp>
+     <sp who="#L1364_F5">
+      <speaker>Martha.</speaker>
+      <p>Out of my inn? No! <stage>(to Boomblehardt)</stage> And you don't want to give everybody a
+       guinea ?</p>
+     </sp>
+     <sp who="#L1364_M2">
+      <speaker>Boom.</speaker>
+      <p>Give everybody a guinea? No, I'll be hanged if I do!</p>
+     </sp>
+     <spGrp>
+      <head>Finale.</head>
+      <sp who="#L1364_mult">
+       <speaker>All.</speaker>
+       <l>Go away, ma'am, go away, ma'am,</l>
+       <l>Go away, ma'am, good day!</l>
+      </sp>
+      <sp who="#L1364_F7">
+       <speaker>O. Lady.</speaker>
+       <l>Defeated</l>
+       <l>And ill-treated,</l>
+       <l>I'm vindictive as you'll find,</l>
+       <l>So prepare you,</l>
+       <l>For to spare you</l>
+       <l>I am not at all inclined!</l>
+      </sp>
+     </spGrp>
+     <sp who="#L1364_mult">
+      <speaker>All.</speaker>
+      <p>Go away ma'am, &amp;c.</p>
+     </sp>
+     <stage>(They hustle her out of gate, c.</stage>
+     <stage>(Curtain.)</stage>
+     <trailer>Printed by Thomas Scott, Warwick Court, Holborn.</trailer>
+    </div>
+   </div>
+
+  </body>
+ </text>
+</TEI>

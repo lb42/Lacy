@@ -1,0 +1,2155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="L0002" xml:lang="en">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>A Practical Man: TEI edition</title>
+    <author ref="lacyp:W0029"><persName>Bernard, Bayle</persName><idno type="wikidata"
+      >Q8005227</idno></author>
+    <respStmt>
+     <resp>TEI conversion</resp>
+     <name>Lou Burnard</name>
+    </respStmt>
+   </titleStmt>
+   <publicationStmt>
+    <distributor>Privately distributed by the Digital Lacy Project</distributor>
+    <idno type="LAE">L0002</idno>
+    <availability>
+     <licence target="https://creativecommons.org/publicdomain/zero/1.0/">The Lacy Project waives
+      all rights to the TEI encoding applied to this material, which it believes to be in the public
+      domain. You may copy, modify, distribute, or perform this work freely. </licence>
+    </availability>
+   </publicationStmt>
+   <sourceDesc>
+    <bibl type="originalSource" n="1.2"><author n="W0029">Bernard, Bayle</author>
+     <title type="main">A Practical Man</title>
+     <title type="sub">An Original Farce in one Act</title>
+     <extent>23 pp (UM copy: 32 - 55)<measure type="pp" quantity="23"/>
+      <measure type="spCount" quantity="392"/>
+      <measure type="spvCount" quantity="0"/>
+      <measure type="txWords" quantity="7627"/>
+      <measure type="spWords" quantity="6634"/>
+      <measure type="stWords" quantity="993"/>
+     </extent>
+     <title level="s"> Lacy's Acting Edition, volume 1, No. 0002</title><idno type="nic"
+      >N00428</idno><idno type="vpp">Vol1iiPractical</idno></bibl>
+    <bibl type="surrogate" subtype="copytext"><ref
+      target="https://lb42.github.io/Lacy/Source/VPP/L0002-vpp.pdf">LoB from VPP</ref><ref
+      target="local:Vol01/L0002/L0002-vpp.pdf"/><ref target="local:Vol01/L0002/Vol1iiPractical.pdf"
+     /></bibl>
+    <bibl type="surrogate"><ref
+      target="https://babel.hathitrust.org/cgi/pt?id=mdp.39015043286031&amp;seq=32 ">UM from
+      HT</ref><ref target="local:Vol01/L0002/L0002-um.pdf"/></bibl>
+    <listEvent>
+     <event type="firstPerf" when="1849-10-20" source="nicTextStart" where="Lyceum">
+      <desc>Premiered at Royal Lyceum Theatre 20/10/1849</desc>
+     </event>
+    </listEvent>
+   </sourceDesc>
+  </fileDesc>
+
+  <profileDesc>
+   <!--S 1 Farce F. FARCE-->
+   <textClass>
+    <catRef target="#sizeS"/>
+    <catRef target="#act1"/>
+    <catRef target="nic:F."/>
+    <keywords>
+     <term>FARCE</term>
+    </keywords>
+   </textClass>
+   <particDesc>
+    <listPerson>
+     <person xml:id="L0002_M1">
+      <persName type="role">Cloudsley</persName>
+      <persName type="spkr" n="114">Clouds.</persName>
+     </person>
+     <person xml:id="L0002_M2">
+      <persName type="role">Horton</persName>
+      <persName type="spkr" n="21">Hor.</persName>
+     </person>
+     <person xml:id="L0002_M3">
+      <persName type="role">Rockstone</persName>
+      <persName type="spkr" n="146">Rock.</persName>
+     </person>
+     <person xml:id="L0002_M4">
+      <persName type="role">Jennings</persName>
+      <persName type="spkr" n="25">Jen.</persName>
+     </person>
+     <person xml:id="L0002_M5">
+      <persName type="role">Biggs</persName>
+      <persName type="spkr" n="47">Biggs.</persName>
+     </person>
+     <person xml:id="L0002_M7">
+      <persName type="role">Client</persName>
+     </person>
+     <person xml:id="L0002_F8">
+      <persName type="role">Mrs. Mildmay</persName>
+      <persName type="spkr" n="36">Mrs. M.</persName>
+     </person>
+     <person xml:id="L0002_F9">
+      <persName type="role">Savoyard Girl</persName>
+      <persName type="spkr" n="2">Girl.</persName>
+     </person>
+     <person xml:id="L0002_mult">
+      <persName type="role">[Multiple speakers]</persName>
+      <persName type="spkr" n="1">Both.</persName>
+     </person>
+    </listPerson>
+   </particDesc>
+  </profileDesc>
+  <revisionDesc>
+   <change when="2026-12-15">Add wikidata link to titleStmt where possible</change>
+   <change when="2025-08-08">Metadata updated from new catalogue</change>
+   <change when="2025-06-25">Header confected</change>
+  </revisionDesc>
+ </teiHeader>
+ <text>
+  <front>
+   <titlePage>
+
+    <titlePart type='main'>A Practical Man.</titlePart>
+    <titlePart>An Original Farce, in one act. </titlePart>
+    <byline>By <docAuthor>Bayle Bernard</docAuthor> (Author of "<title>His Last Legs,"
+      </title><title>" The Boarding School," </title> &amp;c., &amp;c.)</byline>
+    <docImprint>Hailes Lacy, 17, Wellington Street, Strand, London.</docImprint>
+   </titlePage>
+   <pb n="2"/>
+   <performance>
+    <p>Produced at the Royal Lyceum Theatre, Saturday, Oct. 20,1849.</p>
+    <castList>
+     <castItem>
+      <role gender="M">Cloudsley</role><roleDesc>(a Gentleman of imaginative tendencies)</roleDesc>
+      <actor>Mr. Charles Matthews.</actor>
+     </castItem>
+     <castItem>
+      <role gender="M">Horton</role><roleDesc>(a Merchant)</roleDesc>
+      <actor>Mr. F. Cooke.</actor>
+     </castItem>
+     <castItem>
+      <role gender="M">Rockstone</role><roleDesc>(a Solicitor)</roleDesc>
+      <actor>Mr. Granby.</actor>
+     </castItem>
+     <castGroup>
+      <roleDesc>(his Clerks)</roleDesc>
+      <castItem>
+       <role gender="M">Jennings</role>
+       <actor>Mr Honner.</actor>
+      </castItem>
+      <castItem>
+       <role gender="M">Biggs</role>
+       <actor>Mr. Kerridge.</actor>
+      </castItem>
+     </castGroup>
+     <castItem>
+      <role gender="M">Client</role>
+      <actor>Mr. Burt.</actor>
+     </castItem>
+     <castItem>
+      <role gender="F">Mrs. Mildmay</role>
+      <actor>Mrs. Macnamara.</actor>
+     </castItem>
+     <castItem>
+      <role gender="F">Savoyard Girl</role>
+      <actor>Miss Burridge.</actor>
+     </castItem>
+     <castGroup>
+      <roleDesc>Male and Female Clients — Man with Organ.</roleDesc>
+     </castGroup>
+    </castList>
+    <p>Time in Representation—Forty-one Minutes.</p>
+   </performance>
+   <div type="costume">
+    <head>Costume</head>
+    <list>
+     <label>Cloudsley .</label>
+     <item> — Dark-coloured coat, bright buttons—light waistcoat and trousers, without straps—high
+      shirt collar and fancy cravat— gossamer hat—gloves, and cotton umbrella.</item>
+
+     <label>Horton .</label>
+     <item>—An elderly gentleman's attire of the day.</item>
+
+     <label>Rockstone .</label>
+     <item>—Black frock coat—light waistcoat—dark trowsers— white cravat.</item>
+
+     <label>Biggs .</label>
+     <item>—A seedy coat—trousers—cravat—no waistcoat or shirt visible.</item>
+
+     <label>Mrs. Mildmay.</label>
+     <item>—A fashionable walking dress.</item>
+
+     <label>Savoyard .</label>
+     <item>—Costume of an itinerant musician of the country.</item>
+    </list>
+   </div>
+  </front>
+  <pb n="3"/>
+  <body>
+   <head>A Practical Man.</head>
+   <stage>Scene—Rockstone'S Offices at the West End,—a large apartment, with the usual business
+    look, gloomy, dusty, and old-fashioned ; bookcases and deed boxes line the walls, with maps and
+    almanacs; a portrait of a chancellor over the fireplace; a square table R. C., another L. C.,
+    (with desk) heaped with papers, large arm chairs beside it; washing stand and jug, L. H. 2 E.;
+    double desk at back, L. H. ; table with papers, &amp;c., R. H., a door opens on passage , L. H.
+    3 E. ; another on room, R. H. 3 F. ; an outer office at back, R . C. F. Jennings is discovered
+    at table, R. H., writing. A Lady and Gentleman seated at table, L.C, the latter with a
+    newspaper. </stage>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p>
+     <stage>(calling)</stage> Biggs, nearly done ?</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p>
+     <stage>(in outer office)</stage> Only a line or two.</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> Almost the time—and they'll be here to a minute.</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Ready directly.</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> What a lot of work really; seems to have doubled since our chief clerk's been ill.—If our
+     governor wasn't a first-rate man of business he'd never get through it—In court all the
+     morning—after that to a committee—and now two appointments—and council at chambers—besides
+     meeting this gentleman—who hasn't yet come.—Oh! Mr. Rockstone.</p>
+   </sp>
+   <stage>Rockstone comes from R. H. door, and passes to L. H. , followed by a Client whom the Lady
+    and Gentleman join. </stage>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Quite right, my dear sir—if that clause isn't in it, the lease must be altered; so, if you
+     could look in to-morrow— or shall we say Friday, if you like, at half-past eleven? Friday then
+     be it. Good morning to you, madam.—Good morning, my dear sir.—Good morning, good morning,
+      <stage>(bowing them through L. H. door — he turns)</stage> There—cleared the room—and now
+     what's the time ?—Long after one<stage> (looks at his watch, and takes chair L. H., sitting
+      down), </stage> and at two I'm engaged. How very provoking ! Jennings !—quite sure Mr.
+     Cloudsley's not been ?</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p><stage> (R.H.)</stage> Quite, sir.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p>
+     <stage>(L.H.)</stage> Nor sent any message?</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> None, sir, that I have heard.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Very provoking ; hope he will come.</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> A friend of Mr. Wrangham's, sir?</p>
+   </sp>
+   <pb n="4"/>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Yes, Jennings, yes ; my principal client.</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> A gentleman you are going to get some employment ?</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Well, I hope so; I'm trying—must oblige Mr. Wrangham. In addition to which his conduct's so
+     handsome he actually offers me £500 if I will procure his young friend a genteel situation.</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> Five hundred pounds, sir</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> And I'm happy to think I shall be able to serve him. I've something in view which appears
+     just the thing, easy and gentlemanly, not to say dignified ; whilst my pleasure's increased by
+     the fact that Mr. Cloudsley's a man of such talent—a person, it seems, who's adapted to
+     anything.</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> Oh! he is, sir ?</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Yes, honourably connected, educated at Oxford, and been all over Europe—with only one
+     drawback, a slight indecision.</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> Indecision, sir?</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Yes, a little want of practicality which Mr. Wrangham explains by his never having met with
+     a practical friend. The idol of his parents he was allowed to run wild, and grew up a colt to
+     be broken in by misfortune, and surrounded since then by flatterers whose only design was to
+     blind him.</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> He's now come to one, sir, who'll open his eyes.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Well, so his friend hopes—that he'll encounter in me what he's always required, a firmness
+     that will lead him to alter his system.</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> No doubt, sir, no doubt. But I wish he were here ; for at two you'll have these parties to
+     sign the " release," Mr. Horton and Mrs. Mildmay.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Very true, a most important engagement.</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> So you said, sir.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> One which took me six months of hard work to effect, and would cost me several hundreds if
+     it happened to fail—so meet them I must—and—— <stage>(looks at his watch)</stage> Is this youth
+     coming? <stage>(rises)</stage> I could finish that letter—so, Biggs!</p>
+    <stage>Biggs looks from outer office, R. H. F.</stage>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Yes, sir.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Tell me the instant Mr. Cloudsley arrives.</p>
+    <stage> He goes off through R. H. door. </stage>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p>
+     <stage>(advancing, L.H.) </stage>Cloudsley ! Why, Jennings! it never can be ?</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> A friend of Mr. Wrangham. <stage>(still at desk, R.H.)</stage></p>
+   </sp>
+   <pb n="5"/>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> And—and—do you know what he wants?</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> Why to get some employment.</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Ha, ha !—as I'm living, the very same man.</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> Who's the same man ?</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Here's my old friend again from Red Lion Square.</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> What do you mean ?<stage>( advancing, R.H.)</stage></p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Did I never tell you of a client who haunted old Sykes till the clerks used to call him the
+     governor's conscience?</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> No.</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> A chap who ploughed into the office about nine times a day, and couldn't pay for his washing
+     till he had taken advice ?</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> Why, it's never the same.</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Oh, but it is, though—had punished a lot before he tried us—had been a regular vampire to
+     all of his friends— driven one out of town, and given another the gout; and as for their
+     lawyers, why he taxed them as bad as a Master in Chancery.</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> And all to get a berth ?</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Yes, which he did get; had dozens of things, but gave 'em all up, because he found out he
+     was to work : all his pleasure consisted in talking about it!</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> And now he comes here——</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> To punish the governor. Mr. Wrangham, I know, is one of his friends, and——</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> And he gives £500 in hopes to get rid of him. Now I understand his want of decision. But
+     what a rod for the old one—why, Biggs, you ought to tell him.</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Tell him, not I; he'll learn it soon enough. Wait till to-morrow.</p>
+    <stage>Cloudsley is heard in the outer office. </stage>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Mr. Rockstone within ?</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Yes, there he is; that's the man ; that question we shall hear at least ten times a day.</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> Poor Mr. Rockstone!</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Ha, ha! isn't it fun ? But I must say he's here. <stage>(goes to R.H.)</stage> Mr.
+     Cloudsley, if you please, sir. <stage>(turns to office)</stage> Will you step in, sir?</p>
+    <stage>Cloudsley comes from outer office, an umbrella under his arm. Rockstone from R.H. door,
+     and shaking his hand warmly, they advance. Jen. and Biggs go out at back. </stage>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> My dear Mr. Rockstone, how charmed I am to see you!</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> And I you, Mr. Cloudsley—and I you, be assured.</p>
+   </sp>
+   <pb n="6"/>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> As the old friend of Mr. Wrangham—not less than a man so esteemed and distinguished——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Thank you, sir, thank you.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> A man who, standing first in his arduous profession, to the highest sagacity unites the
+     most——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Thank you, thank you — will you be seated?<stage> (Cloudsley puts down his hat and umbrella
+      on a table at back, R.H. ; they sit, Rockstone R. H., Cloudsley L. H.)</stage> — I trust, Mr.
+     Cloudsley, my respect for your friend is a sufficient guarantee of my desire to serve you; but
+     if it were not, sir, the high character he gives both of your talents and principles, ought
+     certainly to form a sufficient inducement.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> You flatter me, really.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Indeed I think not. After the account I've received, I should regard my best efforts almost
+     as a duty— and if I hear in connection with claims such as yours, of a certain trifling
+     defect—a little want of decision——</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> A want of decision ! Why, my dear sir, you're jesting ! decision's a quality for which I am
+     remarkable.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Remarkable?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> The thing, I may say, that distinguished my life; for take any pursuit, did I ever resign it
+     but on practical grounds?—why surgery, for instance?—why, but for my teacher, a fellow who was
+     ignorant of the source of sensation—who allowed the brain and the spine to be an electrical
+     battery; but not the arms and the legs, though they're masses of nerves. Now I said the legs
+     were a pair of conductors, and had almost to kick him to prove I was right.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Practical, certainly!</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Then, sir, engineering—why did I resign that? Now that involves a long and a curious
+     story.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p>
+     <stage>(aside)</stage> Good powers! at this rate he'll gabble all day.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> In engineering, you know, sir, we have two motive forces—steam and the atmosphere—and both
+     have their evils; that of steam, as you know, sir, is a want of condensing.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p>
+     <stage>(aside)</stage> That I fear's your case.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Whilst both of these systems relying on pressure, on what we call in science an exhausted
+     receiver——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p>
+     <stage>(aside)</stage> That's me; I must stop this at once, Mr. Cloudsley.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Allow me, my dear sir, to illustrate their difference .
+     <pb n="7"/> Say now my right leg is a horizontal piston, working one stroke a second, at a
+     pressure of forty-four pounds on the inch. Now, to understand the principle, if you'd place
+     your breast against my feet, and allow me to give you two strokes to the second——
+      <stage>(leaning back and illustrating, Rockstone jumps up.)</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Good powers, Mr. Cloudsley, are you out of your mind ? At two, I must tell you, I've a
+     serious engagement.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p>
+     <stage>(rising)</stage> Well, speak—speak, my dear sir; I'm all attention.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Then to come at once to business, I'm happy to say that I've something in view for you ; but
+     as I should like a little proof of your fitness to take it, will you oblige me by sitting down
+     and just stating your claims.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> My claims, sir ?</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Your claims, education, experience, position, acquirements ; all you know or can do, as a
+     ground I can go upon.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Nothing can be easier.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> And whilst you are about it, <stage>(looks at watch)</stage> as it still wants a quarter, I
+     could step to the party who's the place to bestow, and perhaps arrange a meeting. I'll do so at
+     once ; and if some clients arrive—a city friend I expect, and a lady, his cousin ; a couple, I
+     must tell you, who were once to have been married, and I'm doing all I can to bring together
+     again—why, they needn't disturb you ; you can go on with your work, and I'll be back in five
+     minutes.</p>
+    <stage> He goes out through L. H. door. </stage>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Why, what a capital fellow!—what a perfect phenomenon! A generous lawyer—a rarity great as
+     ever grew in New Holland. What a contrast to Sykes!—a scoundrel who wasted my time for six
+     months, keeping me day after day hanging about his old den, and finding me nothing to do but
+     what he knew must disgust me. But now I've a prospect, a chance of exertion, of something to
+     appease my great hunger of soul—I, who, in these times which need men of action, had been dying
+     of atrophy for want of employment. So now for my task— <stage>(seating himself at desk R.C.)
+     </stage>this statement of claims, which of course I shall put—" Statement of a
+     gentleman,"—:yes, that's the heading; but, hang it, what pens! they're like the cheap trousers,
+     only intended to split, <stage>(tears up paper, seizes a knife, and cuts up pens.) </stage>
+     Failure again !—this is paring a parsnip, and yet a canal as big as——</p>
+   </sp>
+   <pb n="8"/>
+   <stage>Biggs opens office door at back. </stage>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Mr. Horton, sir.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p>
+     <stage>(aside, at desk)</stage> Oh! the city man.</p>
+    <stage>Horton advances L. H., Biggs closes the door. </stage>
+   </sp>
+   <sp who="#L0002_M2">
+    <speaker>Hor.</speaker>
+    <p> Mr. Rockstone's not here.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p>
+     <stage>(rising)</stage> But will be directly, sir ; pray take a seat. Hor. Thank you, sir,
+     thank you. <stage>(aside)</stage> So—I'm the first.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p>
+     <stage>(aside)</stage> And this youth's a lover—a counting house Cupid—well, all I can say
+     is—confound these quills ! I hope the next bundle's better, <stage>(opens another and cuts
+      away, Horton sits, L. H.)</stage></p>
+   </sp>
+   <sp who="#L0002_M2">
+    <speaker>Hor.</speaker>
+    <p>
+     <stage>(aside)</stage> How strangely I feel!—just as great a reserve as if he hadn't
+     explained.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> " Statement of a gentleman."</p>
+   </sp>
+   <sp who="#L0002_M2">
+    <speaker>Hor.</speaker>
+    <p> Still, as she's wished it—as it seems is so anxious, why——</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Might as well think of nibbing the jaws of a crocodile. Funds are up to-day, sir ?</p>
+   </sp>
+   <sp who="#L0002_M2">
+    <speaker>Hor.</speaker>
+    <p> Yes, sir, they are.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Bread stuffs abundant?</p>
+   </sp>
+   <sp who="#L0002_M2">
+    <speaker>Hor.</speaker>
+    <p> Very, sir, very.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> And good spring stock of cotton, and yet trade's very dull—but no wonder at that—Europe
+     manufacturing— Colonies glutted. We've only one chance, sir—we must go to the Pacific—cut a
+     canal through Panama to connect the two oceans, and make a wharf of Owhyee for the whole
+     Archipelago.</p>
+   </sp>
+   <sp who="#L0002_M2">
+    <speaker>Hor.</speaker>
+    <p> And do you imagine that possible ?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Possible, of course; with English money and skill we can get through a crisis, why not
+     through an isthmus ?</p>
+   </sp>
+   <sp who="#L0002_M2">
+    <speaker>Hor.</speaker>
+    <p> But I doubt if 'twould pay us: what trade should we get there ?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> What trade, sir? what trade? why that of a hemisphere! allow me to show you—just say for
+     instance—— <stage>(he wheels round to him, knife in hand.)</stage> I'm England—you're
+     America—and there's China beyond you <stage>(pointing to the washstand)</stage> now I want a
+     canal, and I cut through your middle—which of course makes a current—then the fur coast we'll
+     say being the nape of your neck—I send my goods through you to the central depôt—I take your
+     beaver—and you get my calico. <stage>(takes horton's hat and throws his own handkerchief to
+      Horton.)</stage></p>
+   </sp>
+   <sp who="#L0002_M2">
+    <speaker>Hor.</speaker>
+    <p>
+     <stage>(aside)</stage> An original man this—I should like to have some talk with him.</p>
+   </sp>
+   <pb n="9"/>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> By the bye, that's bad news from the Society Islands—sad insurrection.</p>
+   </sp>
+   <sp who="#L0002_M2">
+    <speaker>Hor.</speaker>
+    <p> Insurrection !</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Oh, frightful: the Society group hard at work cutting throats.</p>
+   </sp>
+   <sp who="#L0002_M2">
+    <speaker>Hor.</speaker>
+    <p>
+     <stage>(rising)</stage> Why when did you hear this? It's not in the papers.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> But 'twas current this morning, with the additional news that they've seized all the
+     shipping.</p>
+   </sp>
+   <sp who="#L0002_M2">
+    <speaker>Hor.</speaker>
+    <p>
+     <stage>(rising)</stage> And we've sent their consignments—I must go to the city instantly.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> And you won't wait for Rockstone ?</p>
+   </sp>
+   <sp who="#L0002_M2">
+    <speaker>Hor.</speaker>
+    <p> Rockstone ! of course not. I've thousands at stake, sir. <stage>(aside)</stage> And
+     Eliza—Eliza—I can't stop even for her at a time such as this. Good morning, sir, thank you—much
+     obliged for your news, it's really most important—most bewildering to me! the Society group
+     cutting up one another.</p>
+    <stage> He goes out through L. H. door. </stage>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Well informed man that; and now to continue— statement of a gentelman—yes, I think that's
+     the heading, and——</p>
+    <stage>Biggs opens office door. </stage>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Mrs. Mildmay, sir.</p>
+   </sp>
+   <stage>Mrs . Mildmay advances, Cloudsley rises, Biggs closing the door. </stage>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> I really beg pardon—I expected——</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Mr. Rockstone—who'll be here in a moment— allow me to offer a seat, <stage>(placing a chair
+      for her, L. H., which she takes.)</stage> And this is the Psyche—a very comfortable soul.
+      <stage>(reseating himself, R. H.)</stage></p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p>
+     <stage>(aside)</stage> But they said Horton was here—he surely can't avoid me after all I've
+     conceded—the advances I have made—worn down as I am to——</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p>
+     <stage>(throwing down the pen)</stage> The very last stump!</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p>
+     <stage>(aside)</stage> But this is woman's history ever crushed till she cannot feel even.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Exquisite weather, madam.</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> Oh, lovely indeed, sir.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Town's very full.</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> Very full, really.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> At the opera last night ?</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> No, sir, I was not.</p>
+   </sp>
+   <pb n="10"/>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> A charming debutante—seen nothing like her since I left Naples.</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> Naples; you've been there ?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Oh, frequently—frequently. <stage>(rising.)</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> And may I ask if you met there a family named Estcourt?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Estcourt! the Estcourts—my most intimate friends, madam. The captain and I gallopped half
+     over Asia, <stage>(taking chair by her side.)</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> Is it possible?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Crossed the Desert together, had a plunge in the Caspian, and smoked a chibouque on a peak
+     of the Caucasus.</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> How very extraordinary: and of course you like Italy?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Like it—an Eden! though to perfect it's claims, I confess that its Eves must come always
+     from England. <stage>(bows.)</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p>
+     <stage>(aside)</stage> What an agreeable person.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> There life is a passion—the arts are an atmosphere —your servant quotes Tasso as he brushes
+     your boots—your pastry-cook moulds you an Apollo in cream—your coachman and footman are Greek
+     characters—and, do you know, with a view of making our streets picturesque, I thought of
+     importing a few of these fellows—we've Italians to conduct operas, why not an omnibus ?</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> An omnibus ?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Yes, ma'am—when in lieu of a savage, who stands like a turnkey, a creature all angles, with
+     his horrid " Bank, bank"—Imagine a being all lightness and curves, who perched on its step with
+     the toe of a Mercury, bends and waves to the public as he gracefully murmurs — Signori,
+     Signori, Andrete al Banco. <stage>(placing his foot on the front rail of his chair, he propels
+      it on the castors standing in attitude.)</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> What a charming idea; but to return to the Estcourts—Julia, you must know, is my dearest of
+     friends, in fact, is engaged to a relation of mine.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Engaged—why she's married!</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> Married, sir!</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Married to Frank Holt, of the 10th!</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> Impossible, sir—you must be mistaken.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Indeed I am not, took place at the Embassy two months ago.</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> When already contracted to—— <stage>(rising.)</stage> Why this conduct is monstrous—her
+     cousins must know of it—I must go to them instantly.</p>
+   </sp>
+   <pb n="11"/>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> And not wait for my friend.</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> I really cannot, this matter involves me—married —when by my means she was engaged to poor
+     George, and I was daily expecting she'd <hi>{name her return.}</hi> The most infamous
+     treatment, it must be explained; but allow me to thank you for what I have heard——</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Very happy, I'm sure, madam.</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> Allow me to thank you, and to bid you good day.</p>
+    <p>
+     <stage>(she goes out at the back, R.D.F., he bowing.)</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Well, really, one meets here very agreeable people, I never passed a morning at a lawyers
+     more pleasantly —and now to proceed—" statement of a gentleman"—yes, I think that will do—so——
+      <stage>(holding the paper before him.)</stage>
+    </p>
+    <stage>Rockstone comes from L. H . door. </stage>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Have you done it ?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p>
+     <stage>(hiding it)</stage> Ahem.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> For you've no time to spare—and—and—now just a question—you were born in the West, I think
+     ?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Yes, sir, I was.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> In a great farming quarter ?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Of course, sir, of course.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Then you knew something of it?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Something, sir, everything—the condition of the farmer has been my favourite study—the
+     question of soils and of chemical agencies——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Very good, so I thought; and so now to explain to you—there's a commission on foot, a
+     government enquiry into the state of the West, and it's in want of a secretary—</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> A secretary!</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Yes ; and the client I've been to is charged to procure him—so I've undertaken to recommend
+     you——</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> My dear Mr. Rockstone.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> As a person in every way likely to suit him—so he's anxious to see you ; but you must go to
+     him at once, for he's loaded with work, and can spare but ten minutes.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> I'll be there, sir, in one.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Especially as I must tell you he's a strict man of business, and won't wait a second beyond
+     the fixed time. Now you know what's your plan, you'll show him your statement, which, of
+     course, is a proof of what you can do—</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p>
+     <stage>(holding it behind him)</stage> Exactly—what I can do ! <stage>(putting paper in his
+      pocket.)</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Which he'll see represents you: and remember,
+     <pb n="12"/>Mr. Cloudsley, that this office obtained may serve as a step to some higher
+     appointment.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Some higher one, sir ?</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> To some permanent post! So lose not a moment— here's his card—it's close by, and my best
+     wishes go with you—my very best wishes. Need I name my delight if this business succeeds—and
+     though I shall now be engaged with two particular clients, yet let me beg you'll return and let
+     me know that you've triumphed.</p>
+    <stage> He goes out at the back, Cloudsley gets his hat and umbrella and walks about. </stage>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> What an excellent fellow, and what marvellous fortune—a public appointment! An office of
+     high and responsible duties—no fear of my staying. Let me see, I'm in order—boots all right,
+     yes—and coat, buttoned up, yes— give a look of business—and take my umbrella, no—think I'll
+     leave it—that'll do—now I'm off, and—hard if I fail— Why, it's the thing I'm designed for—the
+     task of all others for which I've a mission—born in that quarter, bred up among farmers,
+     intimately acquainted with their habits and manners, I must be appointed—and if I happen to
+     serve them, the result, as he says, must be a permanent office, in the treasury or colonies, or
+     perhaps something better, when they find I can speak ; who knows but they'll wish to get me
+     into the "house ?"—no rising man now—party ranks sadly thin—a first-rate debater would be an
+     absolute windfall. Only I'm a fellow that wants pulling out—some strong party motion demanding
+     an enquiry, or perhaps an impeachment— opening with the charge of a dashing ex-secretary, and
+     wound up with the artillery of the leader himself: when, as our fire was failing, and their
+     cheers grew vociferous—when, as certain of triumph, the cry rose to divide, {<hi>I</hi>} spring
+     on the floor and claim a word in reply—" The new member !" they cry— " Order, hush!"—" Hear
+     him, hear him !"—" Who is he ? who is he ?" runs round the back benches—then, as voices sink
+     down, and faces are fixed on me, as I stand there alone to confront the whole host. I plant my
+     foot thus, and in thunder exclaim——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p>
+     <stage>(roars inside)</stage> Jennings</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Oh, zounds ! I forgot——</p>
+    <stage> He runs off by L. H. door, Rockstone and the Clerks come from office. </stage>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p>
+     <stage>(c.)</stage> Why, I can't believe my senses—they've been and are gone ?</p>
+   </sp>
+   <pb n="13"/>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p><stage> (R. H.)</stage> Both, sir, it seems.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> And without explanation ?</p>
+   </sp>
+   <sp who="#L0002_M4">
+    <speaker>Jen.</speaker>
+    <p> Without a word, sir, to any one.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> When it's still scarce the time—and I ran every step ! Why what can be the cause ? This
+     disappointment is ruin.</p>
+   </sp>
+   <sp who="#L0002_mult">
+    <speaker>Both.</speaker>
+    <p> Ruin, sir!</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Ruin—or what's very near it. You know how I've worked to bring this meeting about, but you
+     don't know it's value—that out of the legacies I was to pay 'em to-day they were to lend me
+     £1000—which I've promised a client—a client whose credit and position's at stake, and to whom
+     this sum is essential before six o'clock!</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p><stage> (L. H.)</stage> It is, sir?</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> It is—who, if he doesn't obtain it, may have to stop payment. And more, had they married I
+     was to have had further aid—when now, if they've quarrelled—it's madness to think of it—I must
+     write or go after them—I must see if this breach isn't yet to be healed—and——</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Here is Mr. Horton, sir.</p>
+    <stage> They go out at the back, Horton comes from L. H. door hastily. </stage>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p>
+     <stage>(R. H.)</stage> Oh, my dear sir, how glad I am to see you !</p>
+   </sp>
+   <sp who="#L0002_M2">
+    <speaker>Hor.</speaker>
+    <p>
+     <stage>(L. H.)</stage> Well, you're very good—but this is pleasant news, isn't it ?</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> News?</p>
+   </sp>
+   <sp who="#L0002_M2">
+    <speaker>Hor.</speaker>
+    <p> Of these vagabond islands—frightened me so much that I went off to the city without half the
+     details.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p>
+     <stage>(aside)</stage> Why, what's this about?</p>
+   </sp>
+   <sp who="#L0002_M2">
+    <speaker>Hor.</speaker>
+    <p> So you see I'm come back just to say to your friend that—hope he's still in ?</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Do you mean Mr. Cloudsley ?</p>
+   </sp>
+   <sp who="#L0002_M2">
+    <speaker>Hor.</speaker>
+    <p> The person I met here.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Yes, he's gone out.</p>
+   </sp>
+   <sp who="#L0002_M2">
+    <speaker>Hor.</speaker>
+    <p> Then perhaps you'll oblige me by making an appointment.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> But, my good sir, you've got an appointment with me——</p>
+   </sp>
+   <sp who="#L0002_M2">
+    <speaker>Hor.</speaker>
+    <p> Oh! I can't stop for that——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> You've to meet Mrs. Mildmay——</p>
+   </sp>
+   <sp who="#L0002_M2">
+    <speaker>Hor.</speaker>
+    <p> And I can't stop for her—if your friend's not within I must go on to the city, and perhaps
+     when he's there he'll give me a call. We're in want of an agent to go out to Australia, and I
+     should like his advice, as he understands
+     <pb n="14"/> trade—and as for the re-lease, why I'll sign that to-morrow, or the next day, or
+     any time ; but what I want at present is to see Mr. Cloudsley.</p>
+    <stage> Goes off by L. H. door. </stage>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> So Mr. Cloudsley's the cause—it's him I've to thank ! He's heard of some failure or
+     shipwreck, or other, and this meeting—the labour of months—is destroyed. I break my word, and
+     my client may fail, and all because people can't mind their own business. What had he to do
+     with shipwrecks ? the fellows at Lloyd's manage that well enough. His news wasn't fish, 'twould
+     have kept for a week. But then, Mrs. Mildmay, what has sent her off? No quarrel, it's clear,
+     for the two havn't met, that's still a mystery that requires a key, and——</p>
+    <stage>Biggs comes from outer office door, R. H.</stage>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Mr. Sykes has just called, sir, and left you this note.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> That requires a key, and——</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> And begged, sir, particularly that you'd read it at once.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Why, what's it about ?</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> I think Mr. Cloudsley, sir.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Who?</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Mr. Cloudsley—as he's an old friend of his.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> A what, sir ?</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Who used to assist us in Red Lion Square.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Assist you?</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Pretty much, I believe, sir, as he's helped you to-day.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Biggs!</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> For I know that's his talent—he can cut up appointments as easy as quills.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Gracious powers!</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Stuck there five months, sir, till he'd half killed the business, and</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> I'm dreaming ! <stage>(he tears open the note and reads hurriedly.)</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> So, oddly enough, Mr. Sykes happening to pass as he was leaving the door——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p>
+     <stage>(extending the note)</stage> And—and is this the fact ?</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Every word of it, sir.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Then you treacherous villain, why didn't you tell me ?</p>
+   </sp>
+   <pb n="15"/>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Because Jennings said, sir, you'd found him a place, and, moreover, was likely to get
+     something by it.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Get something by it ? Why, what could I get to repay such an evil ? And this is the act of a
+     client, a friend! But what an escape—that I found him that post.</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Why, yes ; but when <hi>{we}</hi> did——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Well, sir, speak out.</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> He was like a bagatelle ball—he always come back again!</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Merciful goodness!</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Fingers quite frozen, sir, couldn't hold anything.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> And do you mean to say that this harpy was with you five months ?</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> And easily, sir—to a business like yours he'd stick for a twelvemonth.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> I'm paralysed, prostrated, stiffened into parchment! There's but one course to take—that
+     fellow must never set foot here again——</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> That's the only way, sir.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Never be received on any plea whatsoever——</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Very well, sir, he shan't.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> So remember when he comes I'm engaged—and what's more—— <stage>Cloudsley is heard in the
+      office</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Mr. Rockstone within?</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Eh—there he is—run, run—shut him out—if he once enters the room——</p>
+    <stage>Biggs runs to office door, Cloudsley comes from it breathless, and meeting Biggs, whom he
+     throws round to back, advances R. H.</stage>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> My dear Mr. Rockstone !</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p>
+     <stage>(turning)</stage> Oh! it's all over, <stage>(he totters forward and sinks into a chair,
+      L. H.)</stage></p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> I'm back as you wished, sir——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p>
+     <stage>(aside)</stage> As I wished !</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> As you were kind enough to say you'd be dying to see me !</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p>
+     <stage>(aside)</stage> Here's retribution.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> And I've something to tell you that's very absurd.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Absurd!</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> I reached your friend's door as he was entering his carriage, and didn't know till he was
+     gone——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> That you'd got there too late.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> By merely five minutes.</p>
+   </sp>
+   <pb n="16"/>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> When I told you expressly he wouldn't wait one This is your decision—your boasted decision,
+     sir——</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> But what does it matter—I can see him to-morrow.</p>
+    <stage> (placing hat and umbrella on table, R. H.)</stage>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> To-morrow, impossible, he'll decide, sir, to-day— your neglect you may rely on it has
+     settled your claims—the post is gone, sir—is gone, <stage>(he rises and walks about.)</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Well, of course, if it's gone, sir, there's no use regretting it.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p>
+     <stage>(aside)</stage> There's a philosopher!</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> And really on reflection I'm not very sorry, for I doubt after all if 'twas exactly the
+     thing for me.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p>
+     <stage>(aside)</stage> And I wonder what is—unless a straight waistcoat.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> All talk, sir, all talk; but nothing to do.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p>
+     <stage>(aside)</stage> What is to become of me—how to get rid of him?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> So as that is the case, and till something turns up, if you thought, sir, I could prove of
+     any service to you ?</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> To me ?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> In any matter of business, seeing any of your clients?</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p>
+     <stage>(aside)</stage> Ha, ha—there's an offer.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> I trust that you'll say so, and have no reserve; and I flatter myself if you ask Mr.
+     Horton——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p>
+     <stage>(aside)</stage> Horton—deliverance—I could send him to him.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Whom I fancy I have been of some little use to, you——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> About the Pacific—where he's sending an agent ?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> An agent ?</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> And respecting which agent he wants your advice.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> He does—Well that's odd, for if there's a post in the world, I should fancy myself——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> What, sir?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> A pursuit I should fix on above every other——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Would you go abroad ?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> With commerce so long my chief taste and my passion——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Do you actually tell me you'd go to Australia ?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> 'Pon my word, now it's mentioned, I actually think so.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p>
+     <stage>(aside)</stage> Why, what capital news!</p>
+    <stage>Biggs looks from outer office. </stage>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Mr. Rockstone, Lady Grant begs a word at the door.</p>
+   </sp>
+   <pb n="17"/>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Say I'll come instantly. <stage>(Biggs closes the door.) </stage> Then there can't be a
+     doubt, sir, you'd have this appointment.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> I should, sir——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> You would—for he's waiting to see you.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Then I'll go to him of course.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> And this time at once——</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> At once, sir—at once.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> And you'll now give a proof that you can be decided?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Decided!—my hat. <stage>(seizes his hat and pulls on his gloves.)</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p>
+     <stage>(aside)</stage> Well, that looks in earnest.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> The city of course is only half an hour's walk——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> And Bread Street you know—where his name's on the door——</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Bread Street, of course, sir—so now I'm all right—and——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> And now what's the time?—seven minutes past one.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Then at twenty-seven minutes I'm with Mr. Horton.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> At twenty-seven minutes?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Twenty-seven exactly, sir—ask him to-morrow.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Then you're sure of succeeding——</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> And before two o'clock, sir, the blow shall be struck.</p>
+    <stage> He goes through door, L. H., without his umbrella. </stage>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Why, he's gone—really gone—so he can't be so bad. I've a right to infer that he's settled at
+     last; and as that is the case, and my fears are at rest, why now with much pleasure I'll go to
+     her ladyship.</p>
+    <stage> He goes out at back. Cloudsley returns from L. H. door. </stage>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Mr. Rockstone, it's raining, so I'll have my umbrella—he's not here—well, I can take it—just
+     turn up my collar, and button my coat—and <stage>(walking about arranging himself, he
+      pauses)</stage> a life in the Pacific—was ever such luck! —the sphere of all others for which
+     I am fitted—the special pursuit to develop my powers. Talk about Parliament— such slavery as
+     that, where one's baited to death—to be buried in Hansard—when here there's such freedom, such
+     spirit, and scope, I should have the whole ocean to throw myself over—and then the results!
+     Emigration's becoming the hope of the day, and I might direct it to some better shore, perhaps
+     turn discoverer—another Columbus turning up a new world—some continent lying across the south
+     pole, which to reach requires courage almost superhuman—a ship day and night to be dodging the
+     icebergs—a mutiny on board after the seventeenth week; but my voice restores order, my
+     <pb n="18"/> look dispels fear. Surveying calmly <corr>our</corr> peril as I stand at the wheel
+      <stage>(opening his umbrella, he turns it before him as though steering)</stage> a voice at
+     the mast head at last cries out " Land !" We near a new soil—my foot's first on shore— and
+     seizing our flag as I spring up the rocks, I wave up my brave fellows with the heart-stirring
+     cry of—— <stage>(mounting a chair, he springs on table, scattering papers.)</stage>
+    </p>
+    <stage>Rockstone comes from outer office. </stage>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> What do I see !</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Confound it!—I am at the south pole, and here's Ursa Major.<stage> (he jumps down and runs
+      off by L. H. door, Rockstone advances, and sinks into chair, L. H.)</stage></p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> I'm a doomed man; that fellow's my Atropos—my fate, that I feel is to hunt me to
+     destruction. I can see 'em printing my name in the London Gazette. He go abroad?— not if
+     government paid for him ! And it isn't work only ; I can feel my brain going—softening and
+     sinking into a sort of morass. I must make one more effort, or I see it's all over. <stage>(he
+      jumps up and bawls)</stage> Biggs—Jennings—he's gone—d'ye hear me ? He's gone, and on you
+     rests the onus if he ever gets in again. Seize him at the door, and if you're not sufficient
+     send for the police—have a whole station-house, only take care that——</p>
+    <stage>Biggs opens office door. </stage>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Mrs. Mildmay, sir.</p>
+   </sp>
+   <stage> Mrs. Mildmay advances, L. H., the door closing. </stage>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p><stage> (R.H.)</stage> Ah, my dear madam, how glad I am to see you. I learnt you'd been
+     here—had been, and had left.</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p>
+     <stage>(L.H.)</stage> And did you also learn the reason ?</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> No, not a word, madam.</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> That I'd met here a gentleman who——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> And was that fellow the cause? Well, I half guessed as much. An impudent rascal, that——</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> You are mistaken; I never encountered a more agreeable person!</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> What, madam?</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> More elegant manners, or a more refined taste !</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p>
+     <stage>(aside)</stage> Why, here's an impression !</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> And to tell you the truth, it was to speak to that gentleman that I—I've stepped in
+     again.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Mrs. Mildmay !</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> Having learnt from him some news which has
+     <pb n="19"/>not been confirmed, and which makes me most anxious; so I trust he's within ?</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> No, madam, he's not.</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> But I hope he soon will be ?</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> I really can't say.</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> Then I must get you to be kind enough to make an appointment.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> But, madam, you've got an appointment with me !</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> Ah, that can stand over; this affair's pressing.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> But your wish is impossible. He—he's gone to Australia.</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> Gone to Australia ?</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> This very day, madam; the ship sails this evening.</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> You surely are jesting.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Quite true, believe me. Mr. Horton's the means. He's left me to meet him, and really I'm
+     sorry, for he's a very good fellow—a person, I assure you, I esteem very much; but as the die
+     has been cast, and his fate is decided, why——</p>
+    <stage>Biggs looks in from outer office. </stage>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Mr. Rockstone, Mr. Horton's sent to say that there's been an insurrection in the Society
+     Islands, and your friend Mr. Cloudsley needn't give him a call. <stage>(closes the door
+      again.)</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> Why, what capital news. Then he's not gone abroad ?</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> No ; so it seems.</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> And of course you're very likely to see him again ?</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Very likely, madam.</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> Well, this is delightful. I really congratulate you; and now, I suppose, you can send to him
+     instantly ?</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Instantly?</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> Of course, if my peace is at stake. This is a matter, Mr. Rockstone, that endangers my
+     happiness! I must know the truth, sir, and know it at once; and since you prefer it, he can
+     call upon me. I shall now return home, and expect him this evening. Now you really must
+     promise, for this matter is imminent—If you are to see me to-morrow, I shall see him
+     to-day.</p>
+    <stage> She goes off by L. H. door. </stage>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Then I must see this fellow. This woman's in love with him—in love as expressly as words
+     could convey it ; and if I interpose, I shan't even get the loan promised by her; so there's no
+     use resisting—I'm in the coils of a snake —absorption's beginning, and——</p>
+    <pb n="20"/>
+    <stage>Biggs comes from office. </stage>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Mr. Rockstone, he's come.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Oh, of course—I knew that.</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Looking from the door, I saw him enter the street—</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Well, well, I'm resigned.</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> When a queer-looking fellow crossed over and tapped him.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> What do you say ?</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Tapped him, sir.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Arrested!</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> I think so, though I don't know the bailiff.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Arrested, and going to jail; why, that's as good as Australia. <stage>(he jumps up and
+      dances about)</stage> Hurrah, hurrah! I'm a free man—a free man. Biggs, there's a crown for
+     you. Going to prison—I live and I breathe again. I recover my reason, my strength, and my
+     energy—I can now go to business, attend to my clients, and——</p>
+    <stage>Cloudsley returns from L. H. door. </stage>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> My dear Mr. Rockstone !</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Oh! death and the devil, <stage>(he falls in the chair, L.H., and begins kicking —Biggs goes
+      out at the back.)</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Why, pray, what's the matter, sir? <stage>(taking chair opposite.)</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> The matter, indeed—I thought you were arrested!</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Arrested! why, yes, by an unfortunate friend; but don't infer falsely—think I've shewn
+     indecision. I was on the way to the city at the top of my speed, when, whilst evolving a great
+     scheme of colonisation, I forgot the address—</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> And whilst you were here, sir, playing tricks on my table, my friend forgot you—he has no
+     wish to see you.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> No wish, sir ?</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> No wish ! And so now say good-bye to your second appointment.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Well, if this isn't villainous—a practical man actually dying for work, and a conspiracy on
+     all sides to keep him in idleness.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p>
+     <stage>(rises)</stage> And yet if she does love him, 'tis my only escape—I should get rid of my
+     plague and—Mr. Cloudsley, it's now time I should tell you, that you've cost me to-day several
+     hundreds of pounds—</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> What, sir?</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Now I admit all your talent—you're a wonderful
+     <pb n="21"/> man, sir—but your principal skill is in ruining your friends, and I confess I'm
+     too poor to afford your acquaintance.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Mr. Rockstone!</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> So I've a right to expect, if you refuse my last offer, that you'll never think of entering
+     this office again.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> That you may rely upon.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> So I expected—and now, to be plain with you, it's nonsense your thinking of any employment—a
+     soap-boiler could as easily grapple an eel—there's only one thing, sir, to save you from
+     starving, and that is a wife.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> A wife, sir !</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> A wife—a woman of fortune who can give you the dinner which you never can earn.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Why, that's a new notion.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> A new one or not, sir, that's your last plank.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Well, but if it is, sir, I must know where it floats. Marriage, it's true, may be a cure for
+     my complaints, but I've got to find out where the physic's prepared.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> At 200, Harley Street—the lady you met here.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> What, sir!</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Herself—she's now waiting to see you, under the pretence of discussing some news that you've
+     told her—so you can have her if you like, and you've no right to refuse— she'll save you the
+     trouble of making any more victims—if you must have a sufferer, let it be a legal one—prey on
+     your wife.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> But such a dreadfully old woman.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Old woman! What's that to you, sir ? You've no right to a taste except in your gullet! I
+     tell you she's rich !</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Well, I own the temptation——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> And consent ?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Well I do.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Come, that shows a conscience. So you'll go to her at once ?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Of course, sir, of course.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> And to make sure of that I'll see you out of the house!</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Out of the house, sir !</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> No idling this time—no dance on my table.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> But my dear Mr. Rockstone——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> She's waiting to see you.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> But allow me to say, sir——</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> I won't hear a word.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Allow me to thank you——</p>
+   </sp>
+   <pb n="22"/>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Yes, when you get her—thank as much as you like. <stage>(he pushes him through L. H. door,
+      Biggs opens door at back.)</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> Mr. Rockstone—not here!—have they been tussling, I wonder, and gone out into the street to
+     see who's the best man ?</p>
+    <stage>Rockstone returns from L. H. door hastily. </stage>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> All right, Biggs—all right—seen him out of the house, and as the widow's gone home,
+     why——</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p> But here's Mr. Horton, sir. .</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Horton! Confound it! Well, now, then for him. <stage>(he goes out with Biggs at back.
+      Cloudsley is heard in the passage.)</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Mr. Rockstone—Mr. Rockstone — <stage>(louder)</stage> Mr. Rockstone ! I've dropped my
+     handkerchief—I say, sir, I've dropped my handkerchief, and, as I've got a bad cold, I can't go
+     without it. <stage>(puts his head into the door, then enters.) </stage>Not here—then I'll look
+     for it—quite sure that I used it—in this very room—yes—here it is—not very clean—ought to buy
+     another, and a new pair of gloves. Can't go in these to call on a lady, and one too,
+     especially, who—I wish she'd been younger, or a little better looking; but a man can't have
+     everything, and really a fortune does go a great way. If a public career, as it seems, is
+     denied me, why then social enjoyment has a great many charms—dinners, balls, soirées— parties
+     that should become all the fashion—the rush—grouping, night after night, under my chandeliers
+     all that's noble in rank, all that's brilliant in talent—my first night of the season creating
+     a struggle great as Almacks itself—a bal costumé—the quadrilles all historical—the supper by
+     Gunter, the music by Strauss—the rooms of course cleared, presenting to the vision a palatial
+     expanse— <stage>(he runs the tables off on both sides, creating a loud crash. A Savoyard Girl
+      looks in from L. H. door. An organ is heard in passage.)</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_F9">
+    <speaker>Girl.</speaker>
+    <p> Ah, monsieur—monsieur! Charité—charité pour les enfans?</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> There—all's arranged—settees round the sides, and a Camilla japonica chalked on the floor.
+     Then at twelve they arrive—carriage after carriage rattles up to my door— thunder after thunder
+     reverberates from it. Then come the announcements <stage>(knocking on table with a ruler, he
+      announces and receives the company)</stage> — The Countess Frescati—the Countess
+     Frescati—Countess, believe me, I'm delighted to
+     <pb n="23"/> see you! The Duchess Montalban—the Duchess Montalban—Duchess, indeed you've done
+     me a great honour. Her Highness the Princess of Hockenstofgriffenheim—her Highness the Princess
+     of Hockenstofgriffenheim—Your Highness, this condescension is wholly overpowering ; permit me
+     to place a seat—Duchess, you polk; will you allow me the honour ?—any choice as to music ?—my
+     band's wholly German—Mein herr, des Aurora,<stage> (humming a tune and beginning to polk, the
+      Girl, who has watched him, shakes her tamborine.</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_F9">
+    <speaker>Girl.</speaker>
+    <p> Oui, oui, monsieur—la polka, la polka. <stage>(Cloudsley seizing a chair, polks with that —
+      the Girl stepping in, he seizes and polks with her. Rockstone coming from outer office,
+      followed by Horton, Mrs. Mildmay, and Clerks), he seizes and polks with him into R. corner ;
+      then observing his face)</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Ten thousand furies!<stage> ( the Girl runs out by L. H. door —Cloudsley after her
+      —Rockstone pursues and seizes him — drags him back — he falls over chair.)</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> Stop, stop, sir—come back—come back, I insist.</p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> But the lady is waiting, sir.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> The lady is here, sir, and will save you the trouble.</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p>
+     <stage>(advancing)</stage> Yes, Mr. Cloudsley, I am here, sir, to thank you for the information
+     you gave me of Miss Estcourt's marriage, every syllable of which I have had proof was
+     untrue.</p>
+   </sp>
+   <sp who="#L0002_M2">
+    <speaker>Hor.</speaker>
+    <p> And I, Mr. Cloudsley, for your further veracity— your Pacific intelligence, which scared me
+     out of my life !</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> But all which annoyance should, perhaps, make us grateful, since it has tended the sooner to
+     reunite parted friends.</p>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> You see he's overwhelmed; so if you'll enter this room, I'll follow you instantly.</p>
+   </sp>
+   <sp who="#L0002_F8">
+    <speaker>Mrs. M.</speaker>
+    <p> A good-for-nothing creature!—he ought to be banished society.</p>
+   </sp>
+   <sp who="#L0002_M2">
+    <speaker>Hor.</speaker>
+    <p> A meddling impostor! he ought to be sent to the hulks.</p>
+    <stage> They go off by R. H. door. </stage>
+   </sp>
+   <sp who="#L0002_M3">
+    <speaker>Rock.</speaker>
+    <p> And now, sir, for my last communication with you. Luckily I've escaped the ruin with which
+     you have threatened me, so I am able not only to forgive but assist you. Here's a check for
+     twenty pounds; but if you come here again, sir, I'll call in a policeman—do you mark—a
+     policeman! Go
+     <pb n="24"/>now, and plague others—the public's a vast one! it has plenty more victims. I
+     abandon you now to your wits— and the public. <stage>(he goes off through R. H. door with
+      papers, the Clerks remaining at back and L.H. door to show Cloudsley out.)</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> The public—the public—I never thought of that —there certainly is something to be done with
+     the public. They're sensible, generous, and like to encourage a desire for work—as an author,
+     for instance—bring out a new serial —a. strong work of fiction, to be published in parts, six
+     pages of print and three fine engravings, where each number should work up to a point of
+     suspense and leave the reader in agony for thirty-one days—" Genevieve screamed, the knife
+     entered her throat"—but whether it stays there or comes out again you don't know for a month—or
+     what if I tried acting! The stage is a good field—choose comedy, and embody some singular
+     character—illustrate some species of mental infirmity —suppose me successful—and at the close
+     of the piece I step forward to announce it for nightly repetition—I say, ladies and gentlemen,
+     with your kind permission, the little sketch of this evening will be repeated to-morrow—Then,
+     if approved of, I hear the hands going—whilst I go on bowing—and in the midst of this
+     happiness</p>
+   </sp>
+   <sp who="#L0002_M5">
+    <speaker>Biggs.</speaker>
+    <p>
+     <stage>(advancing)</stage> Come, come, Mr. Cloudsley, you must go out. <stage>(he and Jennings
+      seizing Cloudsley, drag him to the back as he continues bowing.)</stage>
+    </p>
+   </sp>
+   <sp who="#L0002_M1">
+    <speaker>Clouds.</speaker>
+    <p> Ladies and gentlemen !—do for heaven's sake say a word for a Practical Man.</p>
+   </sp>
+   <stage>Curtain .</stage>
+
+   <trailer>Printed By Thomas Scott, Warwick Court, Holborn.</trailer>
+  </body>
+ </text>
+</TEI>
